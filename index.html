@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Be My Valentine 💘</title>
+  <meta name="description" content="A tiny interactive Valentine surprise." />
+  <link rel="preload" href="style.css?v=20260203" as="style">
+  <link rel="stylesheet" href="style.css?v=20260203" />
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+  <main class="card" role="main">
+    <section id="intro" class="view active" aria-labelledby="intro-title">
+      <h1 id="intro-title">Hey there 💖</h1>
+      <p>I made you a tiny surprise. Ready?</p>
+      <button id="startBtn" class="btn primary">Start</button>
+    </section>
+
+    <section id="quiz" class="view" aria-live="polite" aria-labelledby="q-title">
+      <div class="progress" aria-hidden="true">
+        <div id="progressBar" class="bar" style="width:0%"></div>
+      </div>
+      <h2 id="q-title"></h2>
+      <div class="yn-buttons">
+        <button id="yesOptionBtn" class="btn yes">Yes</button>
+        <button id="noOptionBtn" class="btn no">No</button>
+      </div>
+    </section>
+
+    <section id="ask" class="view" aria-labelledby="ask-title">
+      <h2 id="ask-title">Will you be my Valentine?</h2>
+      <div class="ask-buttons">
+        <button id="yesBtn" class="btn primary">Yes</button>
+        <button id="noBtn" class="btn no" aria-label="No">No</button>
+      </div>
+    </section>
+
+    <section id="photo" class="view" aria-labelledby="photo-title">
+      <h2 id="photo-title">You make my heart so happy ❤️</h2>
+      <figure class="photo-wrap">
+        <img id="usPhoto" src="assets/images/us.jpg?v=20260203" alt="A favorite photo of us together" />
+      </figure>
+      <p class="note">Happy Valentine’s Day!</p>
+    </section>
+  </main>
+
+  <!-- Playful "another chance" modal -->
+  <div id="chanceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="chance-title" aria-hidden="true">
+    <div class="modal-content">
+      <div class="angry shake" aria-hidden="true">😠</div>
+      <h3 id="chance-title">Hmm... want another chance?</h3>
+      <p>Maybe try that again? Pretty please 💗</p>
+      <div class="modal-actions">
+        <button id="modalChooseYes" class="btn primary">Ok, I'll pick Yes</button>
+        <button id="modalStillNo" class="btn">Still No</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="confetti" aria-hidden="true"></div>
+
+  <script src="script.js?v=20260203"></script>
+</body>
+</html>
